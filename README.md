@@ -7,6 +7,7 @@
 | 技能名称 | 目录路径 | 适用场景 |
 |---|---|---|
 | **会展峰会邀约顾问** (`Exhibition Summit Invitation Consultant`) | `skills/exhibition-summit-invitation-call` | 会展 / 峰会企业用酒邀约外呼、数量区间与回收/票据规则说明、拒绝转场及微信对接跟进 |
+| **K12试听邀约专员** (`K12 Trial Class Invitation Specialist`) | `skills/education-trial-class-invitation-call` | K12课外辅导试听邀约外呼、位置/价格/师资异议应对、薄弱科共情及就近校区老师回电预约 |
 
 ## 快速安装
 
