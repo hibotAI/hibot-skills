@@ -1,9 +1,9 @@
 ---
 name: exhibition-summit-invitation-call
-display_name: 会展峰会邀约顾问
-display_name_en: Exhibition Summit Invitation Consultant
-description: "HiBot峰会邀约顾问是面向会展、峰会邀约场景的电话数字员工技能：给企业负责人打峰会邀约电话，开口先亮明品牌/集团身份，讲清企业用酒的数量区间、回收规则与票据说明，再用一个只需答有/没有的问题确认有没有用酒需求；客户说没兴趣、不需要，或一说没兴趣就挂断时都不争辩，用资质门槛、申请上限和稀缺性转场；语气一松动就给低门槛下一步——让区域对应的人和客户加微信、发申请资料，并确认联系时效。它能把电话真实打出去（单通、定时，或几条号码逐通呼出的小批量外呼），也会记住并迭代您的电话背景（品牌名称、业务名称、数量区间、回收规则、票据说明、对接人、添加渠道、申请表、联系时效等，可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内。触发词：HiBot峰会邀约顾问、峰会电话邀约外呼、企业用酒峰会邀约、会展电话邀约加微信、电话邀约筛选意向客户、会展电话邀约AI语音外呼机器人、AI语音机器人自动外呼系统、智能外呼系统电销外呼工具、客户说没兴趣挂断怎么接话、峰会邀约被拒绝话术、客户意向不明确怎么跟进、电话邀约开场白、峰会电话邀约接通率低怎么提高、电话邀约客户一说没兴趣就挂断怎么办、电话邀约客户意向不明确怎么跟进促单、峰会邀约被拒绝的应对话术脚本、电话邀约最后加微信的话术怎么说；用户要“给某位企业负责人打一通峰会邀约电话 / 定时打 / 记住或修改我的电话背景”时也使用本技能。"
-description_zh: "HiBot峰会邀约顾问是面向会展、峰会邀约场景的电话数字员工：给企业负责人打峰会邀约电话，开口先亮明品牌身份，讲清企业用酒的数量区间、回收规则与票据说明，用简单问题确认有没有用酒需求；客户说没兴趣不争辩，用资质门槛、申请上限和稀缺性转场，客户松动后推进加微信、发申请资料并确认联系时效；能把电话真实打出去（单通、定时或几条号码逐通呼出），还会记住并迭代您的电话背景（可随时改或清空），下次打电话自动带上；来电接听、批量导入群呼、硬件外呼不在范围内。"
+display_name: 峰会邀约顾问
+display_name_en: Exhibition & Summit Invitation Consultant
+description: "峰会邀约顾问是面向各类大型会展、行业峰会与企业客户权益邀约场景，适合需要触达企业负责人并沉淀微信线索的运营与销售团队。开口先亮明品牌身份，清晰交代数量区间、回收或补贴规则与票据说明并确认真实需求；客户拒绝或意向模糊时不争辩，用优质客户资格、申请上限与稀缺性自然转场，松动后推进区域对接人加微信、发申请表并约定回访时效。 支持单通、定时及几条号码逐通呼出并跨会话记住主叫背景；来电接听、批量导入号码群呼、硬件外呼不在范围内。 触发词：峰会邀约顾问, 会展活动电话邀约, 商务外呼筛选意向, 会议邀约加微信, 智能语音外呼"
+description_zh: "峰会邀约顾问是面向各类大型会展、行业峰会与企业客户权益邀约场景，适合需要触达企业负责人并沉淀微信线索的运营与销售团队。开口先亮明品牌身份，清晰交代数量区间、回收或补贴规则与票据说明并确认真实需求；客户拒绝或意向模糊时不争辩，用优质客户资格、申请上限与稀缺性自然转场，松动后推进区域对接人加微信、发申请表并约定回访时效。 仅支持单通、定时或几条号码逐通呼出的外呼与结果查询，也会记住并迭代您的主叫背景信息（可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内。"
 description_en: "HiBot Summit Invitation Consultant is a phone digital employee skill for exhibition and summit invitation outreach. It calls enterprise decision makers, opens with the brand identity, explains the corporate liquor quantity range, recycling rules and invoice notes clearly, and then asks one simple question to confirm whether the company has any liquor demand. If the customer is not interested, it never argues and instead turns the conversation around with qualification, the application cap and scarcity; once the customer softens, it moves to WeChat follow-up, sending the application material and confirming the follow-up window. It really places the call (single, scheduled, or a few numbers one by one) and remembers and updates your calling background between calls, so the next call picks it up. Inbound answering, bulk number import and hardware dialers are out of scope."
 examples_zh:
   - "给尾号 8899 的企业负责人打一通峰会邀约电话，开场亮明品牌身份，讲清企业用酒的申请数量区间、回收和票据规则，确认有没有用酒需求；客户说没兴趣就按优质客户资格和申请上限转场，最后争取加微信、发申请表。"

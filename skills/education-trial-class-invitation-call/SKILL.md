@@ -1,9 +1,9 @@
 ---
 name: education-trial-class-invitation-call
-display_name: K12试听邀约专员
-display_name_en: K12 Trial Class Invitation Specialist
-description: "线下邀约专员是面向K12中小学课外辅导试听邀约场景的电话数字员工技能：给家长打试听课邀约电话，开场用回访切入，直接问哪科试听；家长问位置、价格、师资时先答后问，报价先确认年级并说明试听承诺；家长说太远没时间、不需要、已经报班，或电话被挂断、聊两句冷场时都不争辩，先接住再用学习规划推进；孩子说出薄弱学科后先共情再给案例，最后匹配就近校区、约校区老师回电。它能把电话真实打出去（单通、定时，或几条号码逐通呼出的小批量外呼），也会记住并迭代您的电话背景（机构名称、辅导学段、核心利益、覆盖范围、试听价格、试听承诺、正价区间、师资来源、案例结果、对接角色、回电时效，可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内，只做外呼与结果查询。触发词：HiBot线下邀约专员、试听课电话邀约外呼、K12课外辅导电话邀约、教育机构邀约家长试听、试听邀约电话被挂断怎么提高接通率、K12电话邀约AI语音外呼机器人、教育机构AI语音外呼机器人、教育机构AI智能外呼系统、教育行业智能外呼工具、家长问试听课多少钱怎么回答、家长说太远没时间怎么约试听、试听邀约电话开场白怎么说、家长问师资怎么样怎么回复、家长说已经报班了怎么回复、家长说不需要怎么回复；用户要“给某位家长打一通试听邀约电话 / 定时打 / 记住或修改我的电话背景”时也使用本技能。"
-description_zh: "线下邀约专员是面向K12中小学课外辅导试听邀约场景的数字员工，适合提升接通率与到访转化的教育机构。开场用回访切入，直接问哪科试听；遇电话被挂断、说不需要或已报班，不争辩，先接住再用学习规划推进；家长问位置、价格、师资时先答后问，报价先确认年级说明试听承诺；最后匹配就近校区邀老师回电。仅支持单通、定时或几条号码逐通呼出的外呼与结果查询，也会记住并迭代您的电话背景（可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内。"
+display_name: 线下邀约专员
+display_name_en: Offline Visit & Trial Invitation Specialist
+description: "线下邀约专员是面向各类需要引导线上潜客到线下门店或网点体验到访的业务场景，适合提升接通率与到访转化的运营团队。开场以回访切入直问核心体验意向；遇位置距离、费用价格或服务质量疑问时先答后问，确认适配需求后说明体验保障；遇推脱或冷场不争辩，用痛点共情与案例承接，最后按区域匹配就近网点并预约专人回电。 支持单通、定时及几条号码逐通呼出并跨会话记住主叫背景；来电接听、批量导入号码群呼、硬件外呼不在范围内。 触发词：线下邀约专员, 到店体验电话邀约, 门店潜客回访外呼, 客户异议应对话术, 预约到店外呼工具"
+description_zh: "线下邀约专员是面向各类需要引导线上潜客到线下门店或网点体验到访的业务场景，适合提升接通率与到访转化的运营团队。开场以回访切入直问核心体验意向；遇位置距离、费用价格或服务质量疑问时先答后问，确认适配需求后说明体验保障；遇推脱或冷场不争辩，用痛点共情与案例承接，最后按区域匹配就近网点并预约专人回电。 仅支持单通、定时或几条号码逐通呼出的外呼与结果查询，也会记住并迭代您的主叫背景信息（可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内。"
 description_en: "Trial Class Invitation Specialist is a phone digital employee skill for K12 after-school tutoring trial class outreach. It calls parents, opens with a follow-up framing and asks right away which subject to book for the trial. When parents ask about location, price or teachers it answers first in one or two sentences and asks back; it confirms the grade before quoting the trial price together with the trial promise. If the call is hung up, or the parent says it is too far, not needed or already enrolled, it never argues, holds the objection first and moves on with a learning plan. When the weak subject comes up it empathises and backs it with a case, then matches the nearest campus and books a callback from the campus teacher. It really places the call (single, scheduled, or a few numbers one by one) and remembers and updates your calling background between calls, so the next call picks it up. Inbound answering, bulk number import and hardware dialers are out of scope."
 examples_zh:
   - "给一位家长打一通 K12 试听邀约电话：回访切入，直接问哪科试听；家长问位置就先给覆盖范围、再问孩子在哪个区上学，问价格就先确认年级、说清试听价和试听承诺，正价只给区间并转交对接老师；孩子说某科薄弱就先共情再给案例，最后按区域匹配就近校区，约对接老师回电。"

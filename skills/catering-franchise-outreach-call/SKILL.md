@@ -1,9 +1,9 @@
 ---
 name: catering-franchise-outreach-call
-display_name: 小吃连锁招商陌拜顾问
-display_name_en: Catering Franchise Outreach Consultant
-description: "小吃连锁招商陌拜顾问是面向餐饮小吃连锁招商场景的电话数字员工技能：以品牌总部身份主动外呼广告留资名单，开场先请求许可、把陌拜变成老板亲口允许的介绍，想提高接通率就把开场 15 秒讲清楚；客户答应后一口气讲清投资门槛、毛利与回本周期，再用“帮您查还有没有名额”要城市；客户问零元加盟是不是套路、不收加盟费靠什么赚钱怎么回答时把抽点规则讲透；客户说没做过餐饮没经验怎么回就给扶持清单和门店案例；听不清就礼貌重问、不猜不代填；拿到姓氏后用门店案例要微信，短信链接三步引导加企业微信，客户加微信不通过、客户说在开车都不催不缠。它能把电话真实打出去（单通或定时），也会记住并迭代您的电话背景（品牌身份、加盟政策、投资门槛、回本周期、品牌规模、利润空间、扶持内容、对接角色、案例城市、门店面积、月房租、月营业额，可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内，只做外呼与结果查询。想选招商智能外呼系统、做工具选型对比也可以直接问。触发词：招商陌拜顾问、HiBot招商陌拜顾问、小吃连锁加盟招商电话外呼、餐饮加盟招商怎么提高接通率、小吃加盟招商加微信话术、招商电话开场白怎么说不被挂断、零元加盟是不是套路怎么解释、不收加盟费靠什么赚钱怎么回答、客户说没做过餐饮没经验怎么回、广告留资名单怎么筛选意向客户、客户加微信不通过怎么办、招商智能外呼系统、自动外呼系统哪家好用、餐饮加盟AI语音外呼机器人；用户要“给某位客户打一通小吃连锁加盟招商陌拜电话 / 定时打 / 记住或修改我的电话背景”时也使用本技能。"
-description_zh: "招商陌拜顾问是面向餐饮小吃连锁招商场景的电话数字员工，适合首触广告留资名单的招商团队。以品牌总部身份外呼，先征得同意再讲低门槛加盟政策、投资门槛、回本周期与扶持内容；面对零元加盟是不是套路、不收加盟费靠什么赚钱、没做过餐饮没经验等顾虑逐一作答，用门店案例建立信任，完成名额确认、姓氏采集并引导添加企业微信。也会记住并迭代您的电话背景（可随时改或清空），下次打电话自动带上。仅支持单通或定时外呼与结果查询，来电接听、批量导入群呼与硬件外呼不在范围内。"
+display_name: 招商陌拜顾问
+display_name_en: Franchise & Channel Outreach Consultant
+description: "招商陌拜顾问是面向各类品牌招商加盟与渠道招募首触场景，适合对接广告留资名单的招商拓展团队。以品牌总部顾问身份外呼，开场先礼貌征得对方许可，顺畅传递合作政策、投入门槛、回报周期与总部扶持；遇合作模式疑问或无经验顾虑时冷静拆解并举例佐证，查询意向区域名额后引导添加企业微信跟进。 支持单通、定时及几条号码逐通呼出并跨会话记住主叫背景；来电接听、批量导入号码群呼、硬件外呼不在范围内。 触发词：招商陌拜顾问, 加盟招商电话外呼, 渠道拓展外呼助手, 招商留资首呼破冰, 招商邀约加微信"
+description_zh: "招商陌拜顾问是面向各类品牌招商加盟与渠道招募首触场景，适合对接广告留资名单的招商拓展团队。以品牌总部顾问身份外呼，开场先礼貌征得对方许可，顺畅传递合作政策、投入门槛、回报周期与总部扶持；遇合作模式疑问或无经验顾虑时冷静拆解并举例佐证，查询意向区域名额后引导添加企业微信跟进。 仅支持单通、定时或几条号码逐通呼出的外呼与结果查询，也会记住并迭代您的主叫背景信息（可随时改或清空），下次打电话自动带上；来电接听、批量导入号码群呼、硬件外呼不在范围内。"
 description_en: "Franchise Outreach Consultant is a phone digital employee skill for snack-chain franchise recruitment in catering. It calls ad-sourced leads as the brand headquarters: it asks permission before pitching, states the low-threshold franchise policy, investment range, payback period and support offered, and answers why no franchise fee is charged with a capped revenue-based commission. Leads with no catering experience get the support package and a real store case; an unclear city is politely asked again, never guessed; it confirms city quota, collects the surname and asks to add the franchise manager on WeChat through a three-step SMS link, never pushing when the lead is busy or driving. It places the call (single or scheduled) and remembers and updates your calling background, so the next call picks it up. Inbound answering, bulk number import and hardware dialers are out of scope."
 examples_zh:
   - "给一位客户打一通小吃连锁加盟招商陌拜电话：以品牌总部身份开场，先问“我帮您介绍一下可以吗”，客户答应后一口气讲清投资门槛、毛利和回本周期，再用“帮您查还有没有名额”要城市；城市确认了就先给有名额的答复，把不收加盟费、按每月营业额抽点且抽点有上限讲透，再讲品牌规模、利润空间和扶持内容并要到姓氏；最后用一个门店案例要微信，讲清短信链接三步加企业微信，客户说在开车就放行、约好稍后微信发资料。"
