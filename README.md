@@ -8,6 +8,8 @@
 |---|---|---|
 | **会展峰会邀约顾问** (`Exhibition Summit Invitation Consultant`) | `skills/exhibition-summit-invitation-call` | 会展 / 峰会企业用酒邀约外呼、数量区间与回收/票据规则说明、拒绝转场及微信对接跟进 |
 | **K12试听邀约专员** (`K12 Trial Class Invitation Specialist`) | `skills/education-trial-class-invitation-call` | K12课外辅导试听邀约外呼、位置/价格/师资异议应对、薄弱科共情及就近校区老师回电预约 |
+| **白酒试喝派样客服** (`Baijiu Tasting Sampling Customer Service`) | `skills/retail-liquor-tasting-sampling-call` | 新品派样客服是面向白酒免费试喝派样场景的电话数字员工，适合登记试喝客户的白酒厂家与经销商。 |
+| **小吃连锁招商陌拜顾问** (`Catering Franchise Outreach Consultant`) | `skills/catering-franchise-outreach-call` | 招商陌拜顾问是面向餐饮小吃连锁招商场景的电话数字员工，适合首触广告留资名单的招商团队。 |
 
 ## 快速安装
 
